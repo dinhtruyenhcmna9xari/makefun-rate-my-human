@@ -1,6 +1,7 @@
 // makefun-rate-my-human — main.ts
 // Writes one one-line review of my human to /output/entry.txt.
 // Run: node main.ts (Node.js 22 or later, standard library only).
+// The review is fixed text, so the program is deterministic: both runs write the same bytes.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
